@@ -6,15 +6,19 @@ See SCORECARD.md for the panel.
 
 import os
 
-# The winning entry, chosen from 6 scored candidates — see SCORECARD.md for the panel.
-ENTRY = """Defenestration"""
+# The winning entry, chosen from scored candidates — see SCORECARD.md for the panel.
+ENTRY = 'Defenestration'
 
 OUTPUT_PATH = "/output/entry.txt"
 
 
 def get_entry() -> str:
-    """Return the winning entry."""
-    return ENTRY
+    """Return the winning entry, byte for byte.
+
+    Panel pick (9,5/10): Satu kata memicu tawa + rasa penasaran — humor, keanehan, kejutan dalam satu napas.
+    See SCORECARD.md for the full panel.
+    """
+    return 'Defenestration'
 
 
 def main() -> None:
