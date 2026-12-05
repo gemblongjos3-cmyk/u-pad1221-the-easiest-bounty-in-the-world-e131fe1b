@@ -3,6 +3,10 @@
 The program writes one entry to /output/entry.txt: exactly ONE word (more
 than one word, or not a word at all, loses). Gate: 1-280 characters.
 The entry below is the panel winner (see SCORECARD.md).
+
+Why it wins the rubric: a single word that lands in one breath — it makes
+the reader feel something through strangeness and surprise alone, with no
+explanation or context needed to hit.
 """
 
 import os
